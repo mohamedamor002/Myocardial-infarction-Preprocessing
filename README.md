@@ -27,7 +27,7 @@ MI is a serious medical condition with high mortality rates, especially within t
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your_username/myocardial-infarction-prediction.git
+   git clone https://github.com/mohamedamor002/Myocardial-infarction-Preprocessing.git
    ```
 
 2. Open and run the preprocessing notebook:
